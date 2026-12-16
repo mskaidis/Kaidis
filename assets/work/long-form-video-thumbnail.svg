@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Long-form video thumbnail placeholder</title>
+  <desc id="desc">Replace this neutral placeholder with a real video thumbnail.</desc>
+  <rect width="1280" height="720" fill="#eee3dc"/>
+  <path d="M0 520 420 180l280 235 220-175 360 285v195H0Z" fill="#d7b8a8"/>
+  <rect x="70" y="70" width="1140" height="580" rx="24" fill="none" stroke="#9f5747" stroke-width="3" stroke-dasharray="14 14"/>
+  <circle cx="640" cy="320" r="58" fill="#fffdfc"/>
+  <path d="m626 288 52 32-52 32Z" fill="#9f5747"/>
+  <text x="640" y="455" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="38" font-weight="700">LONG-FORM VIDEO THUMBNAIL</text>
+  <text x="640" y="505" text-anchor="middle" fill="#5f5a58" font-family="Arial,sans-serif" font-size="25">Replace with your published video image</text>
+</svg>

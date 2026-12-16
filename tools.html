@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tools & Platforms | Kaidis Santelices</title>
+    <meta
+      name="description"
+      content="Tools and platforms Kaidis Santelices is proficient in across scheduling, communication, project management, productivity, CRM, recruiting, marketing, and AI automation."
+    />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+      :root {
+        --bg: #f3efec;
+        --panel: #fffdfc;
+        --panel-strong: #f2e4dc;
+        --text: #1d1d1f;
+        --muted: #5f5a58;
+        --line: rgba(27, 22, 19, 0.11);
+        --primary: #9f5747;
+        --primary-dark: #7a3f32;
+        --shadow: 0 18px 48px rgba(36, 24, 20, 0.08);
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(182, 118, 89, 0.08), transparent 28%),
+          linear-gradient(180deg, #f3efec 0%, #f7f3f1 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      a { color: inherit; text-decoration: none; }
+      img { max-width: 100%; display: block; }
+      .container { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        backdrop-filter: blur(16px);
+        background: rgba(245, 241, 238, 0.8);
+        border-bottom: 1px solid var(--line);
+        z-index: 30;
+      }
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        min-height: 76px;
+      }
+      .brand {
+        font-size: 1.1rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
+      .nav a:hover { color: var(--text); }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        padding: 0.9rem 1.4rem;
+        font-weight: 600;
+        transition: transform 0.2s ease;
+      }
+      .btn:hover { transform: translateY(-2px); }
+      .btn-primary {
+        background: linear-gradient(135deg, var(--primary) 0%, #b57563 100%);
+        color: white;
+        box-shadow: 0 14px 32px rgba(159, 87, 71, 0.24);
+      }
+      .btn-secondary {
+        background: transparent;
+        border: 1px solid var(--line);
+        color: var(--text);
+      }
+
+      .page-header {
+        padding: 64px 0 18px;
+      }
+      .eyebrow {
+        margin: 0 0 14px;
+        font-size: 0.78rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--primary-dark);
+        font-weight: 700;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(2.6rem, 4vw, 4.3rem);
+        line-height: 0.96;
+        letter-spacing: -0.07em;
+      }
+      .page-header p {
+        margin-top: 18px;
+        max-width: 760px;
+        color: var(--muted);
+        font-size: 1.06rem;
+      }
+
+      .tool-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+        padding: 22px 0 70px;
+      }
+      .tool-card {
+        background: rgba(255,255,255,0.62);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        padding: 24px 20px 18px;
+      }
+      .tool-card h2 {
+        margin: 0 0 18px;
+        font-size: 1.35rem;
+        letter-spacing: -0.04em;
+      }
+      .tool-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .tool-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--panel-strong);
+        border: 1px solid rgba(27,22,19,0.06);
+        border-radius: 999px;
+        padding: 8px 12px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--text);
+      }
+      .tool-logo {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        object-fit: contain;
+        background: white;
+        border: 1px solid rgba(0,0,0,0.06);
+      }
+      .tool-fallback {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.52rem;
+        font-weight: 800;
+        background: linear-gradient(135deg, #d5b7a9, #f3e8e1);
+        color: var(--primary-dark);
+      }
+
+      footer {
+        padding: 0 0 36px;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      @media (max-width: 760px) {
+        .nav { display: none; }
+        .tool-grid { grid-template-columns: 1fr; }
+        .topbar-inner { justify-content: space-between; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand">Kaidis Santelices</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html#about">About</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="tools.html">Tools</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <a href="index.html#contact" class="btn btn-secondary">Hire Me</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-header">
+        <p class="eyebrow">Professional Toolkit</p>
+        <h1>Tools I’m proficient in.</h1>
+        <p>
+          I work comfortably across scheduling, communication, operations, productivity,
+          client management, recruitment, marketing, and modern AI-powered workflows.
+        </p>
+      </section>
+
+      <section class="tool-grid">
+        <article class="tool-card">
+          <h2>📅 Calendar & Scheduling</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googlecalendar.svg" alt="Google Calendar" /><span>Google Calendar</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftoutlook.svg" alt="Microsoft Outlook" /><span>Microsoft Outlook</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/calendly.svg" alt="Calendly" /><span>Calendly</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoft.svg" alt="Microsoft Bookings" /><span>Microsoft Bookings</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/doodle.svg" alt="Doodle" /><span>Doodle</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/motion.svg" alt="Motion" /><span>Motion</span></span>
+            <span class="tool-item"><span class="tool-fallback">RA</span><span>Reclaim AI</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>📧 Email & Communication</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/gmail.svg" alt="Gmail" /><span>Gmail</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftoutlook.svg" alt="Outlook" /><span>Outlook</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/slack.svg" alt="Slack" /><span>Slack</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftteams.svg" alt="Microsoft Teams" /><span>Microsoft Teams</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/zoom.svg" alt="Zoom" /><span>Zoom</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googlemeet.svg" alt="Google Meet" /><span>Google Meet</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>📋 Project & Task Management</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/asana.svg" alt="Asana" /><span>Asana</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/clickup.svg" alt="ClickUp" /><span>ClickUp</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/monday.svg" alt="Monday.com" /><span>Monday.com</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/trello.svg" alt="Trello" /><span>Trello</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/notion.svg" alt="Notion" /><span>Notion</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/todoist.svg" alt="Todoist" /><span>Todoist</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>📄 Documents & Productivity</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftword.svg" alt="Microsoft Word" /><span>Microsoft Word</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftexcel.svg" alt="Microsoft Excel" /><span>Microsoft Excel</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftpowerpoint.svg" alt="Microsoft PowerPoint" /><span>Microsoft PowerPoint</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googledocs.svg" alt="Google Docs" /><span>Google Docs</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googlesheets.svg" alt="Google Sheets" /><span>Google Sheets</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googleslides.svg" alt="Google Slides" /><span>Google Slides</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/adobeacrobatreader.svg" alt="Adobe Acrobat" /><span>Adobe Acrobat</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/canva.svg" alt="Canva" /><span>Canva</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>☁️ File Management & Storage</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googledrive.svg" alt="Google Drive" /><span>Google Drive</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftonedrive.svg" alt="OneDrive" /><span>OneDrive</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/dropbox.svg" alt="Dropbox" /><span>Dropbox</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftsharepoint.svg" alt="SharePoint" /><span>SharePoint</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>💼 CRM & Client Management</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/salesforce.svg" alt="Salesforce" /><span>Salesforce</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/hubspot.svg" alt="HubSpot" /><span>HubSpot</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/zoho.svg" alt="Zoho CRM" /><span>Zoho CRM</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/monday.svg" alt="Monday CRM" /><span>Monday CRM</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/clickup.svg" alt="ClickUp" /><span>ClickUp</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>📊 Reporting & Data</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoftexcel.svg" alt="Excel" /><span>Excel</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/googlesheets.svg" alt="Google Sheets" /><span>Google Sheets</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>👥 HR & Recruitment</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/linkedin.svg" alt="LinkedIn" /><span>LinkedIn</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/indeed.svg" alt="Indeed" /><span>Indeed</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/workable.svg" alt="Workable" /><span>Workable</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>📱 Social Media & Marketing</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/canva.svg" alt="Canva" /><span>Canva</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/meta.svg" alt="Meta Business Suite" /><span>Meta Business Suite</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/mailchimp.svg" alt="Mailchimp" /><span>Mailchimp</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/hubspot.svg" alt="HubSpot" /><span>HubSpot</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/capcut.svg" alt="CapCut" /><span>CapCut</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>🖥️ Executive / Remote Support</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/loom.svg" alt="Loom" /><span>Loom</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/lastpass.svg" alt="LastPass" /><span>LastPass</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/calendly.svg" alt="Calendly" /><span>Calendly</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/zapier.svg" alt="Zapier" /><span>Zapier</span></span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2>🤖 AI & Automation</h2>
+          <div class="tool-list">
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/openai.svg" alt="ChatGPT" /><span>ChatGPT</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/anthropic.svg" alt="Claude" /><span>Claude</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/google.svg" alt="Gemini" /><span>Gemini</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/microsoft.svg" alt="Microsoft Copilot" /><span>Microsoft Copilot</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/zapier.svg" alt="Zapier" /><span>Zapier</span></span>
+            <span class="tool-item"><img class="tool-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/notion.svg" alt="Notion AI" /><span>Notion AI</span></span>
+            <span class="tool-item"><span class="tool-fallback">O</span><span>Otter.ai</span></span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> Kaidis Santelices. All rights reserved.</footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

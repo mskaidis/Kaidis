@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Short-form video preview placeholder one</title>
+  <desc id="desc">Replace this neutral placeholder with a real short-form video preview.</desc>
+  <rect width="720" height="900" fill="#e6d7cd"/>
+  <rect x="36" y="36" width="648" height="828" rx="28" fill="none" stroke="#9f5747" stroke-width="3" stroke-dasharray="12 12"/>
+  <circle cx="360" cy="365" r="66" fill="#fffdfc"/>
+  <path d="m344 329 58 36-58 36Z" fill="#9f5747"/>
+  <text x="360" y="545" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="30" font-weight="700">SHORT VIDEO 01</text>
+  <text x="360" y="590" text-anchor="middle" fill="#5f5a58" font-family="Arial,sans-serif" font-size="21">Replace with a real preview</text>
+</svg>

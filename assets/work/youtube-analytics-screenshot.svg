@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube Studio analytics screenshot placeholder</title>
+  <desc id="desc">Replace this placeholder with your actual YouTube Studio screenshot.</desc>
+  <rect width="1280" height="720" fill="#f0eeeb"/>
+  <rect x="70" y="65" width="1140" height="590" rx="20" fill="#fffdfc" stroke="#d8d1cc" stroke-width="3"/>
+  <rect x="70" y="65" width="1140" height="82" rx="20" fill="#e9e4e0"/>
+  <path d="M70 127h1140v20H70Z" fill="#e9e4e0"/>
+  <circle cx="112" cy="106" r="12" fill="#9f5747"/>
+  <rect x="150" y="94" width="300" height="24" rx="12" fill="#c8beb8"/>
+  <rect x="112" y="190" width="460" height="36" rx="8" fill="#d9d2cd"/>
+  <rect x="112" y="257" width="500" height="280" rx="14" fill="#f7f3f1" stroke="#ded7d2" stroke-width="2" stroke-dasharray="10 10"/>
+  <path d="m150 480 85-65 76 27 94-94 72 46 92-72" fill="none" stroke="#b6a49a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="660" y="257" width="480" height="280" rx="14" fill="#f7f3f1" stroke="#ded7d2" stroke-width="2" stroke-dasharray="10 10"/>
+  <text x="640" y="590" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="30" font-weight="700">YOUTUBE STUDIO SCREENSHOT</text>
+  <text x="640" y="628" text-anchor="middle" fill="#5f5a58" font-family="Arial,sans-serif" font-size="22">Replace with your actual analytics image</text>
+</svg>

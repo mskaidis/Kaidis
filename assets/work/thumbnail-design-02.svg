@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Designed thumbnail placeholder two</title>
+  <desc id="desc">Replace this neutral placeholder with a thumbnail you designed.</desc>
+  <rect width="1280" height="720" fill="#dfe5e2"/>
+  <rect x="55" y="55" width="1170" height="610" rx="20" fill="none" stroke="#6d817c" stroke-width="3" stroke-dasharray="14 14"/>
+  <path d="M120 530 410 190l230 240 180-145 340 245v100H120Z" fill="#bbc9c3"/>
+  <text x="640" y="355" text-anchor="middle" fill="#1d1d1f" font-family="Arial,sans-serif" font-size="40" font-weight="700">YOUR THUMBNAIL DESIGN 02</text>
+  <text x="640" y="410" text-anchor="middle" fill="#5f5a58" font-family="Arial,sans-serif" font-size="25">Replace with original artwork</text>
+</svg>
